@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="48%" stop-color="#1E4B78"/>
+      <stop offset="82%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.22" cy="0.56" r="0.35">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="duneBack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C9873E"/>
+      <stop offset="100%" stop-color="#A86927"/>
+    </linearGradient>
+    <linearGradient id="duneFront" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D99B52"/>
+      <stop offset="100%" stop-color="#B97832"/>
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="truckBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="routeArc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#FDE68A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Golden Hour Sky -->
+  <rect width="800" height="600" fill="url(#skyGrad)"/>
+  <rect width="800" height="600" fill="url(#sunGlow)"/>
+  <circle cx="176" cy="316" r="46" fill="#FEF3C7" opacity="0.9"/>
+
+  <!-- Subtle Saudi Skyline Silhouette on Horizon -->
+  <g fill="#163759" opacity="0.62">
+    <rect x="495" y="280" width="24" height="68"/>
+    <rect x="526" y="255" width="28" height="93"/>
+    <!-- Iconic Tower Arch Silhouette -->
+    <path d="M565 210 L592 210 L592 348 L565 348 Z"/>
+    <ellipse cx="578.5" cy="236" rx="7" ry="18" fill="#F59E0B" opacity="0.65"/>
+    <rect x="602" y="268" width="22" height="80"/>
+    <rect x="632" y="244" width="26" height="104"/>
+    <polygon points="645,212 632,244 658,244"/>
+    <rect x="668" y="278" width="28" height="70"/>
+  </g>
+
+  <!-- Intercity Network Arc & Pin Nodes Above Horizon -->
+  <path d="M90 190 Q400 72 710 190" stroke="url(#routeArc)" stroke-width="3.5" stroke-dasharray="10 8" fill="none"/>
+  <g>
+    <circle cx="145" cy="166" r="8" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="285" cy="128" r="8" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="435" cy="116" r="10" fill="#15803D" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="575" cy="136" r="8" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="675" cy="172" r="8" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.5"/>
+  </g>
+
+  <!-- Desert Dunes -->
+  <path d="M0 338 Q160 288 340 334 T720 326 L800 336 L800 388 L0 388 Z" fill="url(#duneBack)"/>
+  <path d="M0 356 Q220 318 430 358 T800 348 L800 400 L0 400 Z" fill="url(#duneFront)"/>
+
+  <!-- Sweeping Multi-Lane Highway -->
+  <polygon points="0,382 800,382 800,600 0,600" fill="url(#roadGrad)"/>
+  <rect x="0" y="382" width="800" height="6" fill="#F59E0B" opacity="0.85"/>
+  <rect x="0" y="572" width="800" height="8" fill="#E2E8F0" opacity="0.45"/>
+  <!-- Highway Lane Dashes -->
+  <g fill="#F8FAFC" opacity="0.72">
+    <rect x="40" y="454" width="66" height="8" rx="4"/>
+    <rect x="150" y="454" width="66" height="8" rx="4"/>
+    <rect x="260" y="454" width="66" height="8" rx="4"/>
+    <rect x="370" y="454" width="66" height="8" rx="4"/>
+    <rect x="480" y="454" width="66" height="8" rx="4"/>
+    <rect x="590" y="454" width="66" height="8" rx="4"/>
+    <rect x="700" y="454" width="66" height="8" rx="4"/>
+  </g>
+
+  <!-- Speed Motion Streaks Behind Truck -->
+  <g stroke="#FEF3C7" stroke-width="4" stroke-linecap="round" opacity="0.55">
+    <line x1="72" y1="344" x2="156" y2="344"/>
+    <line x1="48" y1="378" x2="146" y2="378"/>
+    <line x1="94" y1="414" x2="156" y2="414"/>
+  </g>
+
+  <!-- Truck Road Shadow -->
+  <ellipse cx="412" cy="492" rx="224" ry="20" fill="#020617" opacity="0.58"/>
+
+  <!-- Modern White & Navy Enclosed Moving Box Truck -->
+  <g>
+    <!-- Enclosed Cargo Box -->
+    <rect x="192" y="294" width="320" height="156" rx="10" fill="url(#truckBody)" stroke="#0F2942" stroke-width="3"/>
+    <!-- Navy Top & Bottom Accent Stripes -->
+    <rect x="192" y="294" width="320" height="30" rx="8" fill="#0F2942"/>
+    <rect x="192" y="422" width="320" height="28" fill="#0F2942"/>
+    <rect x="192" y="416" width="320" height="6" fill="#D98A1E"/>
+    <!-- Protective Side Emblem on Cargo Box -->
+    <circle cx="352" cy="372" r="28" fill="#0F2942" opacity="0.08"/>
+    <path d="M339 372L348 381L366 362" stroke="#15803D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Aerodynamic Cab -->
+    <path d="M518 332 L588 332 C603 332 616 341 623 354 L644 396 C648 404 650 413 650 422 L650 450 L518 450 Z" fill="#FFFFFF" stroke="#0F2942" stroke-width="3"/>
+    <!-- Roof Wind Deflector -->
+    <path d="M518 298 C550 298 584 312 598 332 L518 332 Z" fill="#0F2942"/>
+    <!-- Cab Navy Skirt -->
+    <rect x="518" y="422" width="132" height="28" fill="#0F2942"/>
+    <rect x="518" y="416" width="132" height="6" fill="#D98A1E"/>
+    <!-- Windshield & Side Window -->
+    <path d="M532 344 L585 344 C595 344 605 350 610 360 L624 388 L532 388 Z" fill="#1E3A5F"/>
+    <polygon points="540,348 566,348 552,384 540,384" fill="#60A5FA" opacity="0.28"/>
+
+    <!-- Headlight Beam Glow -->
+    <polygon points="650,420 790,402 790,470 650,442" fill="#FEF3C7" opacity="0.26"/>
+    <rect x="640" y="422" width="10" height="16" rx="3" fill="#FEF3C7"/>
+
+    <!-- Chassis & Fuel Tank -->
+    <rect x="210" y="450" width="424" height="16" rx="4" fill="#1E293B"/>
+    <rect x="424" y="452" width="58" height="22" rx="5" fill="#64748B"/>
+
+    <!-- Rear Wheel -->
+    <circle cx="278" cy="468" r="34" fill="#0F172A" stroke="#334155" stroke-width="3"/>
+    <circle cx="278" cy="468" r="18" fill="#CBD5E1"/>
+    <circle cx="278" cy="468" r="8" fill="#0F2942"/>
+
+    <!-- Front Wheel -->
+    <circle cx="578" cy="468" r="34" fill="#0F172A" stroke="#334155" stroke-width="3"/>
+    <circle cx="578" cy="468" r="18" fill="#CBD5E1"/>
+    <circle cx="578" cy="468" r="8" fill="#0F2942"/>
+  </g>
+</svg>
